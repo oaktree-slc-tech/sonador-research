@@ -1,0 +1,3 @@
+SONADOR_URL: "http://sonador.imaging:8070"
+SONADOR_APITOKEN: "example-api-token"
+SONADOR_IMAGESERVER: "imaging-orthanc"
