@@ -1,6 +1,6 @@
 SONADOR_URL: "http://imaging:8070"
 SONADOR_APITOKEN: "secure-api@sonador-dev"
-SONADOR_IMAGESERVER: "Orthanc-Dev"
+SONADOR_IMAGESERVER: "dev01"
 SONADOR_INTERNALDNS: True
 
 OBJECTS_ACCESSID: 'jupyter'
