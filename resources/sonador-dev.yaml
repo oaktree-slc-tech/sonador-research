@@ -1,1 +1,19 @@
-/home/jovyan/work/env/npd-orthanc-datacenter.yaml
+# Sonador
+SONADOR_URL: 'http://imaging:8070'
+SONADOR_APITOKEN: 'secure-api@sonador-dev'
+SONADOR_IMAGESERVER: 'dev01'
+SONADOR_INTERNALDNS: True
+
+# Object Storage
+OBJECTS_ACCESSID: 'jupyter'
+OBJECTS_SECRET: 'jupyter@analytics'
+OBJECTS_ENDPOINT: 'http://object-storage:9000'
+CASEFOLDER_BUCKET: 'playground'
+
+# AirFlow
+AIRFLOW_URL: 'http://airflow:8060'
+SONADOR_SERVICE_CLIENT_ID: 'airflow'
+
+# MLFlow
+MLFLOW_TRACKING_SERVER: 'http://mlflow:5000'
+MLFLOW_EXPERIMENT_ID: 'ml-example01-chf'
