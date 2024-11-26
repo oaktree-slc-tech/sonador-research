@@ -1,7 +1,7 @@
 # Sonador Examples
 [Sonador](https://sonador.oak-tree.tech) is an open-source cloud platform for medical imaging visualization and research. It helps researchers and developers solve clinical and scientific challenges by providing tools to create real-time, secure, and scalable solutions.
 
-![Sonador is an open source platform for medical data and research. It provides a medical imaging database, integration with artificial intelligence, image and 3D visualization, and integrations to enable data exchange.](https://code.oak-tree.tech/oak-tree/medical-imaging/imaging-development-env/-/wikis/uploads/img/sonador.capabilities.svg)
+<img alt="Sonador is an open source platform for medical data and research. It provides a medical imaging database, integration with artificial intelligence, image and 3D visualization, and integrations to enable data exchange" src="https://code.oak-tree.tech/oak-tree/medical-imaging/imaging-development-env/-/wikis/uploads/img/sonador.capabilities.svg" width="100%" />
 
 This respository contains tutorials and reference documents (in the form of [JupyterLab](https://www.oak-tree.tech/blog/first-steps-jupyter) notebooks) which describe how Sonador's client libaries work and provides examples of how to work with data stored in Orthanc.
 
