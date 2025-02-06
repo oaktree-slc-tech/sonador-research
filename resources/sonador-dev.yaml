@@ -17,3 +17,7 @@ SONADOR_SERVICE_CLIENT_ID: 'airflow'
 # MLFlow
 MLFLOW_TRACKING_SERVER: 'http://mlflow:5000'
 MLFLOW_EXPERIMENT_ID: 'ml-example01-chf'
+
+# Denver University Natural Knee Data
+NATURAL_KNEE_FOLDER: '/home/jovyan/work/data/natural-knee/m3d'
+TOTALSEGMENTATOR_TMP: '/home/jovyan/work/Sonador/examples/data/total-segmentator'
