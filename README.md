@@ -13,12 +13,19 @@ This respository contains tutorials and reference documents (in the form of [Jup
   - [Building AI Applications with Sonador](https://code.oak-tree.tech/oak-tree/medical-imaging/sonador-examples/-/blob/master/sonador-client03.ai-lung.ipynb?ref_type=heads). Shows how data from Sonador/Orthanc can be transformed into formats which can be consumed by AI tools such as [`lungmask`](https://pypi.org/project/lungmask).
   - [Working with DICOM-SEG in Sonador](https://code.oak-tree.tech/oak-tree/medical-imaging/sonador-examples/-/blob/master/sonador-client04.api.dicom-seg.ipynb?ref_type=heads). Shows how to take output from external tools such as [`lungmask`](https://pypi.org/project/lungmask), encode to DICOM-SEG using the `highdicom` library, and upload to Sonador/Orthanc.
 
+#### Notebook Media
+Notebooks and pages within the repository should reference datasets and images via URL. This allows for notebook text to be displayed in web previews (embedded images cannot be parsed by the preview system utilized by GitLab and GitHub) and for the notebook content to be scraped by search engines and chatbots.
+
+**IMPORTANT**: images from the [Sonador open source project](https://sonador.oak-tree.tech), [Sonador AI](https://eu.sonador.ai), or [Oak-Tree Technologies)[https://www.oak-tree.tech] should be referenced via their [Acorn](https://www.oak-tree.tech) API endpoint. These URLs will have the form: `https://www.oak-tree.tech/content/api/images/{ image-uid }/large`. _The image UID will be a integer value._ Examples:
+
+* Sonador Worklist Brower: `https://www.oak-tree.tech/content/api/images/1174/large`
+* Airflow UI: `https://www.oak-tree.tech/api/images/1163/large`
+
 
 ## Notebook Configuration
 The Jupyter notebooks in this repository serve as both tutorials and technical references for interacting with Sonador's core components. They demonstrate how to connect to the platform, retrieve imaging data, and integrate Sonador's capabilities with external tools such as AI models, structured reporting, and DICOM segmentation workflows.
 
 To maintain consistency across examples, the notebooks follow a structured approach for handling connection parameters, authentication credentials, and software dependencies. This ensures that users can easily configure their environment and reproduce the demonstrated workflows.
-Managing Credentials
 
 #### Credentials
 Sonador provides [end-to-end security](https://code.oak-tree.tech/oak-tree/medical-imaging/imaging-development-env/-/wikis/security.index) for managing medical data. This includes the ability to [manage users and groups](https://www.oak-tree.tech/blog/sonador-security-auth), [credentials](https://code.oak-tree.tech/oak-tree/medical-imaging/imaging-development-env/-/wikis/dev.credential-management), and [resources](https://code.oak-tree.tech/oak-tree/medical-imaging/imaging-development-env/-/wikis/security.authorization). The notebooks in this repository use "configuration" or "environment" files to manage their credentials. These are `yaml` documents which include URLs, authorization tokens, and other settings required to interface with Sonador's systems.
